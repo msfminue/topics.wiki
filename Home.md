@@ -1,1 +1,1 @@
-Welcome to the topics wiki!
+[TOP Page](https://github.com/msfminue/topics/wiki/)
